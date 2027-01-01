@@ -6,10 +6,6 @@ Aplikasi web untuk membagi tagihan makan bareng sesuai pesanan masing-masing, le
 
 **[Coba langsung di patungan-nota.vercel.app](https://patungan-nota.vercel.app)**
 
-| Scan struk | Bagi per item | Kirim tagihan |
-|:---:|:---:|:---:|
-| <img src="docs/scan.png" width="250" alt="Kotak pilihan foto struk atau pilih dari galeri"> | <img src="docs/bagi.png" width="250" alt="Daftar item dengan tombol nama pemesan"> | <img src="docs/tagihan.png" width="250" alt="Tagihan tiap orang dengan isi pesan WhatsApp"> |
-
 ## Masalah yang diselesaikan
 
 Sehabis makan bareng, membagi rata sering tidak adil, sedangkan menghitung per orang merepotkan karena ada diskon, servis, dan pajak. Strukki membaca struknya, membagi setiap biaya secara proporsional, lalu menyiapkan pesan tagihan yang tinggal dikirim.
@@ -98,12 +94,3 @@ docs/               Tangkapan layar
 
 Server tidak menyimpan foto. Nota, kontak, dan rekening hanya tersimpan di browser pengguna. Foto struk diproses Google Gemini, dan pada jatah gratis dapat dipakai Google untuk mengembangkan produknya. Peringatan ini juga tampil sebelum pengguna memotret.
 
-## Keterbatasan
-
-- Data tidak tersinkron antarperangkat dan hilang kalau data browser dihapus.
-- Ketelitian scan bergantung pada kualitas foto, jadi hasilnya perlu dicocokkan dengan struk.
-- Belum ada batas scan per pengunjung, sehingga jatah gratis bisa habis dipakai bersama.
-
-## Pembuat
-
-Dibuat oleh [nopitaa](https://github.com/nopitaa) dengan bantuan Claude Code sebagai asisten pemrograman.

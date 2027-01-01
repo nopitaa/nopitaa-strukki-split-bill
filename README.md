@@ -1,6 +1,6 @@
 # Strukki
 
-Aplikasi bagi tagihan sesuai pesanan. Foto struk dikirim ke server kecil ini, lalu server meminta Gemini API membacanya dengan API key milikmu.
+Aplikasi bagi tagihan sesuai pesanan. Foto struk dikirim ke server kecil ini, lalu server meminta Gemini API membacanya dengan API key milikmu. Dan kamu bisa mencobanya langsung disini https://patungan-nota.vercel.app
 
 ## Yang dibutuhkan
 1. Node.js 22 atau lebih baru: https://nodejs.org
